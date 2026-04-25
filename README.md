@@ -1,20 +1,21 @@
 # ShankariBhat_Assignment1_ImageJ
 This repository contains image analysis and data of FNBP1 and discrete fluorescence
 
-#**Introduction: FNBP1**
+**Introduction: FNBP1**
 FNBP1 (Formin-Binding Protein 1) is a key membrane-associated protein that belongs to the F-BAR (Fes/CIP4 Homology-Bin/Amphiphysin/Rvs) family. Proteins in this family are characterized by their ability to bind to phospholipid membranes and induce curvature, which is essential for various cellular processes such as endocytosis, vesicle formation, intracellular trafficking, and membrane remodeling. FNBP1 plays an important role in linking membrane deformation to the actin cytoskeleton, thereby coordinating structural and dynamic changes within the cell.
 
 Functionally, FNBP1 interacts with actin-regulating proteins and contributes to processes like cell motility, membrane invagination, and cytoskeletal organization. Due to these roles, FNBP1 is not uniformly distributed within the cell. Instead, it localizes in the form of discrete puncta or short tubular structures, which correspond to active sites of membrane remodeling or protein accumulation.
 
 Fluorescence microscopy enables visualization of these localization patterns by tagging FNBP1 with a fluorescent marker. The resulting images show bright punctate signals against a darker background. Quantifying these puncta is important because it provides insights into protein distribution, cellular activity, and functional organization. In this study, I performed a systematic image analysis to detect and count FNBP1-positive puncta, thereby generating both qualitative and quantitative data about its intracellular localization.
 
-#**Image Information**
+**Image Information**
 Protein: FNBP1 (Formin binding protein 1)
 Source: Opencell database (https://opencell.sf.czbiohub.org/) 
 Raw image link: https://opencell.sf.czbiohub.org/target/CID000528
 Image format: TIF
 What is being counted: dicrete fluorescence signals (the white dots/spots-particles), not cells
 
+**Steps to analyze**
 #Step 1: Opening and Preserving the Raw Image
 I began the analysis by opening the fluorescence image in ImageJ using the File → Open option. Immediately after loading the image, I saved a duplicate copy in TIFF format as Raw_Image.tif without making any modifications. This step was essential to preserve the integrity of the original data and to ensure that I could always return to the unaltered image if needed. Maintaining a raw version of the dataset is a critical aspect of scientific analysis, as it allows for transparency, reproducibility, and verification of results at any stage of the workflow.
 
@@ -48,6 +49,6 @@ Finally, I performed particle analysis using Analyze → Analyze Particles. I se
 #Step 11: Saving All Outputs
 After completing the analysis, I saved all relevant outputs for documentation and submission. This included the processed image, the thresholded binary image, the final outlined output image, and the CSV files containing particle-level data and summary statistics. Saving these files ensures that the entire workflow is transparent, reproducible, and well-documented.
 
-#**Conclusion**
+**Conclusion**
 Through a systematic and carefully controlled workflow in ImageJ, I successfully identified and quantified FNBP1 fluorescent puncta. Each step, from preprocessing to particle analysis, was optimized to ensure accurate detection and reliable quantification. The results provide meaningful insights into the spatial distribution and intensity of FNBP1 within the cell, demonstrating the effectiveness of image-based quantitative analysis.
 
