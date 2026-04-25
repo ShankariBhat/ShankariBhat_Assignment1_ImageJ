@@ -11,6 +11,7 @@ Functionally, FNBP1 interacts with actin-regulating proteins and contributes to 
 
 Fluorescence microscopy enables visualization of these localization patterns by tagging FNBP1 with a fluorescent marker. The resulting images show bright punctate signals against a darker background. Quantifying these puncta is important because it provides insights into protein distribution, cellular activity, and functional organization. In this study, I performed a systematic image analysis to detect and count FNBP1-positive puncta, thereby generating both qualitative and quantitative data about its intracellular localization.
 
+
 #**Image Information**#
 
 Protein: FNBP1 (Formin binding protein 1)
@@ -18,6 +19,7 @@ Source: Opencell database (https://opencell.sf.czbiohub.org/)
 Raw image link: https://opencell.sf.czbiohub.org/target/CID000528
 Image format: TIF
 What is being counted: dicrete fluorescence signals (the white dots/spots-particles), not cells
+
 
 
 #**Steps to analyze**#
